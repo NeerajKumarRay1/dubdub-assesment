@@ -2,24 +2,24 @@
   "puzzle_id": "final-3",
   "news_date": "2027-01-01",
   "grid": [
-    "#########",
-    "###CHIP##",
-    "######A##",
-    "######C##",
-    "####PATH#",
-    "###B#L###",
-    "#ODI#BOWL",
-    "###L#U###",
-    "##CLIMATE"
+    "#CHIP####",
+    "####A##S#",
+    "#SCORE#A#",
+    "####T##F#",
+    "##CRICKET",
+    "#P##A##T#",
+    "#APOLOGY#",
+    "#T#######",
+    "#HIRING##"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
-      "row": 2,
-      "col": 4,
+      "row": 1,
+      "col": 2,
       "answer": "CHIP",
-      "clue": "Tiny component at the center of Trump's AI-export decision",
+      "clue": "Hardware component featured in a debated trade bill.",
       "topic": "current_affairs",
       "source": {
         "title": "Trump hesitates to sign AI chip export bill: 'We'll see.' - Mashable",
@@ -30,10 +30,24 @@
     {
       "id": "2D",
       "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PARTIAL",
+      "clue": "Adjective describing a delayed approach that incurs a penalty.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cost of being AI late or partial - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjRDX3lScGxleHlTWnNoNnRyajMyOENReEJuQ1N1S0ZLQ21ha0o5NXFscU1jNU9EVFVvX2ZsRHg5cjhHWnFMa3lQN0hKQXlTTFFFMHowbFBPYXE4QnZLZzJodjFZbU1ReG15VlNsZjBzVlg2WFkwMlZTZGdDNE1lT3FFQVNjQnFDRkxDQnZsMExSTVFFOXBVRTcySTJRS2pNcDlJLVcyTWtEdGxR0gGyAUFVX3lxTE1nMGx1LTBzUzE1eWpIZ2tnQTNlcUR1dURHMkFPcU9LS0FuVGNqS1o3c1cxVWpIaFZsaERFeUpfSUhFTTQwMmI2N3c5blhINWhBSnZhVnBYMFpuRkRLaHk3b0Y4UGE5dElsN0doeDBseWxRMExFeWZTdldoQmtnekxHSm5aSDBrbXpDRkwtYzdlRFZDbmxEbmgxV3dCanNoUWgzS1lCbEs2T0tVUmVUT01fTVE?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
       "row": 2,
-      "col": 7,
-      "answer": "PACT",
-      "clue": "Possible US-China safety agreement prompted by Beijing's AI-model proposal",
+      "col": 8,
+      "answer": "SAFETY",
+      "clue": "Kind of pact hoped for through proposed tech regulations.",
       "topic": "current_affairs",
       "source": {
         "title": "China proposes law to curb runaway AI models, raising hope of US safety pact - The Guardian",
@@ -42,12 +56,26 @@
       }
     },
     {
-      "id": "3A",
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SCORE",
+      "clue": "Record-breaking 264 not out registered by Saim Ayub.",
+      "topic": "sports",
+      "source": {
+        "title": "Saim Ayub smashes record-breaking 264 not out, registers highest individual List A score by Pakistani - ANI News",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSXlwVnhQUTlsMmt5TEJnb0JrMkhfU3h2dkp3RmFRcUpINmtEcXR6d3FJbGJKWE92NHZNOWRyZUNPNnpMSzhadEhzVXQ4ZUN4U25GRGZ5UDhJTnlZOGxQTGFlQ21HVlhWOWF5VkhYcFdPZ0l5ZXg0dVNhTHZWZ1V3WWVIX2pXMkxJdVJGT25sS2NlejhuNGhKckFxaFlrdVJSUWFXalJOOVNiamJiOG5jMmU5YUU5bmtFbGJEX0tPc2FxZW5HVDZBTXdCOWtwOVI5YmFOd3ZQS20tNGlvUEZDa0hxcmRSMUNQd2s4aGkxSQ?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
       "direction": "across",
       "row": 5,
-      "col": 5,
-      "answer": "PATH",
-      "clue": "Route Kanitkar maps out for India's 2027 World Cup campaign",
+      "col": 3,
+      "answer": "CRICKET",
+      "clue": "Sport associated with India's path to the 2027 World Cup.",
       "topic": "sports",
       "source": {
         "title": "Kanitkar outlines India’s path to 2027 Men's Cricket World Cup - ICC",
@@ -56,44 +84,16 @@
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 5,
-      "col": 6,
-      "answer": "ALBUM",
-      "clue": "The Who's first studio release in almost eight years",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Who to return with first album in nearly eight years in 2027 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WT2U3TldvcVVPVFJvSE9jUzB0dEEyamIyUldDZDdtZkZEXzRuZTBBTF9DcVIyN1lWVExrbTBzRlNVbVVTN2g0OUJHRmQwWWMyZUU4SFRTQXBsVkU?oc=5",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "5D",
+      "id": "6D",
       "direction": "down",
       "row": 6,
-      "col": 4,
-      "answer": "BILL",
-      "clue": "Proposed law on AI-chip exports that Trump has yet to sign",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Trump hesitates to sign AI chip export bill: 'We'll see.' - Mashable",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96UFZQRmNGSGczSDUtMEpXZF8tMk50ZEhXWUxDM0ZjNnZjOWNnNGRVYmVJaFRwY0JwRFgtNWMwWEJpVGpKMDlfWDE3SFY2LUQ4RzVYUDN5NW1ad1JGMnhISVQ0ZGVUUS1USDNrTEdsN29Gc3o1UTJjeWFDLXQ?oc=5",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
       "col": 2,
-      "answer": "ODI",
-      "clue": "Three-letter format of India's first one-day international against Zimbabwe",
+      "answer": "PATH",
+      "clue": "What Kanitkar outlines for India toward the 2027 tournament.",
       "topic": "sports",
       "source": {
-        "title": "New year, same intensity: Kohli, Iyer sweat in Eden Gardens nets as India gears up for first ODI against Zimbabwe - Deccan Herald",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHJJVmpVeWtMdDJ0WHdBcGVpSHVfY2NhLUlkU2tyRDdFSzRVWGhlQ1k2Ti02b2YwdjBZbTRtUnlLLWN5R3otRC1ReHlTaldtS1RSMmFkeHJ0NGZrTlNUaUtMNVVkVWdZb1J3Z2tjWWxuaktJV3BUNDEzb2tyaW12YVkxTDhzYUFpdC1ZTXp3?oc=5",
+        "title": "Kanitkar outlines India’s path to 2027 Men's Cricket World Cup - ICC",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFdSTXk0Rkh1Mmk4WE5zWmRkU2w5VUdDdUVwYVVBRnhDY1JlNnQ3Y0t2c1F0N2RHaEt0Zm84TW9xbURZVDB6cFE5Z3p3Vng5LTA2Z3EwMHRHTUFjaE1EenNXRmV4UGtRWFR5ampIRHJnbWxDcE5IazB2RXhCUDVERWZGMmVzc01iTjh4MmpZTy1aOVprb1ZlZl9EY3lSQVNTOVg4REkzY0tBOEJZRXR1Mm51Z0F3bDZ4cl9WYWZscFAwYWF2REVfMXItMGhoamM?oc=5",
         "published_date": "2027-01-01"
       }
     },
@@ -101,13 +101,13 @@
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 6,
-      "answer": "BOWL",
-      "clue": "Postseason college-football game, often named for its sponsor",
-      "topic": "sports",
+      "col": 2,
+      "answer": "APOLOGY",
+      "clue": "What AICWA demands from a gathering in Dubai.",
+      "topic": "entertainment",
       "source": {
-        "title": "Bowl game schedule today: Previewing the College Football Playoff matchups on Jan. 1 - USA Today",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1hlcUdEaWh4OURJWHoxek9oR2JVMnpQMjhKdjExcjRFcm1jVkFCTV9RLUdWR1JfZ0NBdzVhSXNuZ2dpU0NlVFhSLWZZcU1zVWtnYm02QmhzM3dDeWtMNHlGWTR4UGt1bFItTlVYSXdFYXdKeldsak1NLTZVOG1rRjB1QkVMbU1hdjhvaUtWUjJSLXphZjU1VUtaZFVwNVgxdksxZDdpb2lXU2dMcklFdFZKX2hCT3M?oc=5",
+        "title": "AICWA demands apology from Anup Jalota, film fraternity over Dubai gathering - Telangana Today",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGdsRDJqaDZDQWJNXzNRMFVOUG80THIxRlFLMkZTbHVPSzUxNWh5UlpNbHNDNjE2eF9CWmtQODhZMnl5bTNTSFRtbFNnQ2d2ZW9sVUFjLVN6NjY2MVBqbHBHRFRnQ3hKUm9Rcm9xcFk2OVIzLVlDdC16ZC01dS1SNWI4ZWxDY0huS0xVcGN6SjhKSEgyOU1reTlmSGJKV1k0VlZRRQ?oc=5",
         "published_date": "2027-01-01"
       }
     },
@@ -115,13 +115,13 @@
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 3,
-      "answer": "CLIMATE",
-      "clue": "Planet-wide warming crisis the Guardian asks how to fix by 2050",
-      "topic": "other",
+      "col": 2,
+      "answer": "HIRING",
+      "clue": "Method used by the RBI to bolster its technical capabilities.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Could we fix the climate crisis by 2050? This is what it would take - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
+        "title": "RBI looks to strengthen AI, cybersecurity capabilities via lateral hiring - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDM0enU5X0tLSjF5dWtscWVSdUVGU0FNQ2ZUSTVaUjlaNjVSbjllQzZhWTQxSkh6d3VfNUxzV3JFcWIxN3lCTFVJNU9OTzgzZ1p6bFBrWF80bEpsbTBobGRMQW9QdDRYMmF1R20ycEg2RkdwWTYtVFZ2WHNDakVteWlIdWZkTmdTbFJKemdCYmM3NTRUTGV5a3FuazFUa3VoV1VURGRNejBQZWwyOTNfSUhfZV9VcmQ3S2ktTkZPbnlNLTFvRFlJZEFZd3VwTnllNWFuV09B0gHbAUFVX3lxTE83Q2ZPajhpNVdueTVPenBkeFYtb3FYQVFTMmlQOVN4dG5ZaWh1OXQ5ODAzTDFPaEVrQndpR0ROWUx1WmFVYmZZang3cWJsOEJnYVpSMkk0a3JFTXcwRGlaenYwaGtGNlhOOGQ1bi1ld3NGbllNQW1SNDFwaUVOZ2lFOHJhbE5JcEI2bXd6ajNibDZGMVJFb3pRVS0xUWt1NVNfZmVQaE5FSVVoMUhXd3F1cjIzOHE5a3J3cmhucXVPUUkwWTdzSkpQLXExRmZmSEphU0hQX0RPSXpxZw?oc=5",
         "published_date": "2027-01-01"
       }
     }
@@ -131,16 +131,16 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": "PATH"
-        },
-        {
-          "word": "6A",
-          "guess": "ODI"
-        },
-        {
-          "word": "7A",
-          "guess": "BOWL"
         },
         {
           "word": "1A",
@@ -148,30 +148,30 @@
         },
         {
           "word": "2D",
-          "guess": "PACT"
+          "guess": "PARTIAL"
         },
         {
-          "word": "4D",
-          "guess": "ALBUM"
+          "word": "3D",
+          "guess": "SAFETY"
         },
         {
-          "word": "5D",
-          "guess": "CHIP"
+          "word": "7A",
+          "guess": "APOLOGY"
         },
         {
           "word": "8A",
-          "guess": "CLIMATE"
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "ALBUM"
+          "word": "7A",
+          "guess": "APOLOGY"
         },
         {
           "word": "1A",
@@ -179,31 +179,31 @@
         },
         {
           "word": "2D",
-          "guess": "PACT"
+          "guess": "PARTIAL"
         },
         {
-          "word": "3A",
-          "guess": "PATH"
+          "word": "3D",
+          "guess": "SAFETY"
         },
         {
-          "word": "5D",
-          "guess": "BILL"
+          "word": "4A",
+          "guess": ""
         },
         {
-          "word": "6A",
-          "guess": "ODI"
+          "word": "5A",
+          "guess": "CRICKET"
         },
         {
-          "word": "7A",
-          "guess": "BOWL"
+          "word": "6D",
+          "guess": ""
         },
         {
           "word": "8A",
-          "guess": "CLIMATE"
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
@@ -214,31 +214,31 @@
         },
         {
           "word": "2D",
-          "guess": "PACT"
+          "guess": "PARTIAL"
         },
         {
-          "word": "5D",
-          "guess": "CHIP"
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": "ALBUM"
-        },
-        {
-          "word": "6A",
-          "guess": "ODI"
-        },
-        {
-          "word": "7A",
-          "guess": ""
+          "word": "3D",
+          "guess": "SAFETY"
         },
         {
           "word": "8A",
-          "guess": "CLIMATE"
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "APOLOGY"
         }
       ],
       "gave_up": false,

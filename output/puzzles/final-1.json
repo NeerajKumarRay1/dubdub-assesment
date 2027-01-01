@@ -2,28 +2,28 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-30",
   "grid": [
-    "###A###B#",
-    "###C#CHIP",
-    "CACTI##L#",
-    "###O#I#L#",
-    "#DARKNESS",
-    "#####D###",
-    "####FILMS",
-    "#####A###",
-    "HOLLAND##"
+    "#NCERT###",
+    "##H######",
+    "#FILMS###",
+    "C#P#A##B#",
+    "A##INDIAN",
+    "C###I##N#",
+    "TAMIL##K#",
+    "I###A##S#",
+    "#########"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 4,
-      "answer": "ACTOR",
-      "clue": "Job of the 30-year-old star who passed Zoe Saldana's box-office record",
-      "topic": "entertainment",
+      "col": 2,
+      "answer": "NCERT",
+      "clue": "Educational publisher behind a newly issued social science textbook",
+      "topic": "other",
       "source": {
-        "title": "Tom Holland Becomes Highest-Grossing Actor At 30 With $15.6 Billion, Beats Zoe Saldana - NDTV",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkVWU3BQOFRGYkNNd1pLM09OSnRjUHJiV1BsQUhKTi11QXB0LU1OcUtaUThNaUtPcDcweGRKaXFCSjlJeWt6ZFd4SGpXZWxKRWdpb0ljOWV5NGhTczIxMkF5ZFo4dXEzUE5NWHBRUnpkNUtTay1EYVdGdGN1NklvVUltaHNaS05vdGp0ZmpiRkJGTnlvZFpPdVNYbk9QTV9fdGs5OU1PNmI0RE9qdXdISG9QeWJ5aWUyMHk1eFBYSTJ2UlpMX2440gHPAUFVX3lxTE91ZlhqNHRRXzRQVWhQREd3UWh1SGd6VjNWN0d4WFVkdUpOeXNkRXVBTjJSVTRKZlBOUk5ZX0N0NnFyMGN1aVlEUUVCcmFzWEhYV1lTM0V2RVlMbjJ0cEw1R1MxSWFyR1FHTmk1TnJMR2tObkxQbkFtZjV1U3R6QUloOG9nU2dWWjJlNU90d0pmbmVTRlpzWGJMR2FQejB4Ukc1MGRzZ3pHcTVRa3RpTDBDbi1jcWRENmZ4clpsS1l4Y0pfZnA3V245LWY3bXdOdw?oc=5",
+        "title": "NCERT’s new Class 10 Social Science book talks about Dharma, Operation Sindoor, Naxal-free India - The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ0NONjdMT0dUSHo3RFJFS004ZFNZSXZ6Zk1ZM2h5MERUSWV3NHllaFBHb2tRVC1waFZCT05DaTlhX0pqMUhlQTdkTEtESERsSmx6VHV5d0VIZkpPeTRzREY4MUppS2NndUpLbm43bXplR3BQUi04LW5CLUplU0dZWXphekhESHpFdXo1a3hCVTd4dDc2UXJGUTdlS2JFWmFZNG9KWGh5UUpDaEh1YVdfdmRmQ19YcUVtNzBFRmQxTk5jUDBPNXpwSWxvMTNQd1R3MUR3TDNBYVFKVlV5Vm5iOHp30gHoAUFVX3lxTFBXbENTOEJ0VV9qaDA3eEprcGl6NTR3VUZfTzZEOTMxMHpzQXNsSGwzdF8xU0c3bFpCUGVETzZZMTFYWnllZ09fSERDeFlHeENDWnpOM2JyVE5tX3pNUFBZVERMZmJIdTNUNHVmNHZSbUZRVWhVMzVHZWg1QVZvelNNNExFNGlMbjdCV1hBRmh3X3gyRVZmZGtVV21ibzVHTmZXY29DRE1OSjhHSUVEQ0l0dDJIX0x3MVZtN3FqUUJ3TnJzNFJjUnR6NDEzWVd0Q3FzUXFoSl93U1k0ZnE2YVhhRkI2dV83U3E?oc=5",
         "published_date": "2026-12-30"
       }
     },
@@ -31,23 +31,9 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 8,
-      "answer": "BILLS",
-      "clue": "What a 2027 prediction says AI must finally settle",
-      "topic": "current_affairs",
-      "source": {
-        "title": "12 Predictions For 2027, The Year AI Has To Pay Its Bills - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHp4aWNMc1pWTTY2cmNybzZaTkg4OXhPakVaZ3UyZWVSSHE0UG9HdW5oakFmdmtZTlhXT2ZMQjUwaW9zR3VTWjZ1dThubW1oTFNMeVRkeFpaVUtlUEFWck5pOWtzS1hRSncycThzbUQ1ZUNKaXM5Z1d0X2prblhNR1gtTmJlY2JIdmVMNVd3bnpsVk5Hd2laYU9GakNuS1RXSEk3NWF6aXZaNmRQcUMw?oc=5",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 2,
-      "col": 6,
+      "col": 3,
       "answer": "CHIP",
-      "clue": "Tiny semiconductor at the center of the modern tech shift",
+      "clue": "Semiconductor hardware driving a modern technological revolution",
       "topic": "current_affairs",
       "source": {
         "title": "Semiconductor and AI Revolution - pib.gov.in",
@@ -56,26 +42,12 @@
       }
     },
     {
-      "id": "4A",
+      "id": "3A",
       "direction": "across",
       "row": 3,
-      "col": 1,
-      "answer": "CACTI",
-      "clue": "Desert plants built for drought, now struggling with climate extremes",
-      "topic": "other",
-      "source": {
-        "title": "Cacti, the plants built for drought, can’t cope with climate extremes - Mongabay",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb05fa2pMSlZzeTdtU1NVSjlRWjhKZDF4MmctXzRZWmFpNXFYVm5kQUtoNTA1Q21IckRkMHdfaFo1SmJPeVY5bTdrVFZpTGJTX0Vab1B5UGFoWWxuT0pzdktjcjJLWW11RkxhZXU1LVl6VFdGYUxpa3prOUdibjhEWlJBMzd6eEY4ODBCd0F3VzhHQjVqY0JHNG9seFpvNGdNbTJuMy1wTUZTaHNtSDdfZnVsRy1RZElvX2JuV1hDOTPSAcYBQVVfeXFMUENtYXUwamJHU1BZdXFQXzFpVjRaQlNoREtLeHhJNS1IbGRveHppRHI0UGZHcDVDbTNtYmdOemZaa1FzYUl3OTRDYWI3RVoxVHUtQVRhY1NReTk3LVJwLVp4RzlaUDlhSzc3RTExYWdVSGlYd1dBZWZiM0xjRFFONmJ2anFuQzFzOUxGS2dnUlRBRTMzSkdvYkNqSVNhQkFnN3BxMzNzWUNGdEZSOWZ6SWdYZV85dnFhcXJtb2tDcGN5Mjk5dldn?oc=5",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 6,
-      "answer": "INDIAN",
-      "clue": "Adjective describing the quiet films that marked 2026",
+      "col": 2,
+      "answer": "FILMS",
+      "clue": "Quiet motion pictures that made a mark in 2026",
       "topic": "entertainment",
       "source": {
         "title": "The 'quiet' Indian films that made a mark in 2026 - BBC",
@@ -84,26 +56,54 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "DARKNESS",
-      "clue": "In the Werwulf review title, what lies beyond?",
-      "topic": "entertainment",
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "MANILA",
+      "clue": "Metro region subject to a 24-hour public weather forecast",
+      "topic": "other",
       "source": {
-        "title": "Film Review: “Werwulf” – Beyond the Darkness - The Arts Fuse",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BR3Z4QkhEdGJkaUVHZlJnTzdEQUlZM2VvdWFHLVhDd3dDVmJmeGZPellMdWdlaVRxdTBiS0NQOG0ta211LXJJS0RuTEpjVFlMMmNpVGZSOUNxNkx1OTZpZHZaNElodC05Y3AtVEItXzNadk94S3dn?oc=5",
+        "title": "24-HOUR PUBLIC WEATHER FORECAST Issued at 4:00 AM, 31 December 2026 SYNOPSIS: Easterlies affecting the country. Forecast Weather Conditions Area: Metro Manila and the rest of the country Weather Condition: Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms Caused By: Easterlies Impacts: Possible flash floods or landslides during severe thunderstorms Forecast Wind and Coastal Water Conditions Area: The eastern sections of Northern and Central Luzon Wind Speed: Moderate Wind Direction: Southeast to South Coastal Waters: Moderate / (1.5 to 2.5 meters) Area: Southern Luzon, Visayas, and Mindanao Wind Speed: Light to Moderate Wind Direction: East to Northeast Coastal Waters: Slight to Moderate / (0.6 to 2.5 meters) Area: The rest of Luzon Wind Speed: Light to Moderate Wind Direction: North to Northeast Coastal Waters: Slight to Moderate / (0.6 to 1.8 meters) Extremes of Temperature and Relative Humidity for The 24-hour Period Ending 8:00 PM YESTERDAY Minimum T - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSDM0WlJKS1FiSWRIS3RWSmNwX0ZPS1g1N0VZMmRyZjk0YlRZT29ES1ZuRGZ2eHJ1ZGRyNm5VWVNvaVRQQUxfZGFiVlRicVlFWjk3WC1acndVaUp4d2tPdHptRUJqQ2drTEJkOGpZX1JKR0lKV2xuaWNCeU0zRHlHWjhVRGFYcVBhdXVNWGdnYko4UEZVVlBNaExaTkhUdDl6WGl4UWp0VTI4MXUzU3U2V2dOT2VGVTBGOWludFFSY1VEdFV5dVN3N1BhUzExa0FSQUJxaEs3YXRDVjEySUE?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CACTI",
+      "clue": "Drought-adapted flora struggling against severe climate shifts",
+      "topic": "other",
+      "source": {
+        "title": "Cacti, the plants built for drought, can’t cope with climate extremes - Mongabay",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb05fa2pMSlZzeTdtU1NVSjlRWjhKZDF4MmctXzRZWmFpNXFYVm5kQUtoNTA1Q21IckRkMHdfaFo1SmJPeVY5bTdrVFZpTGJTX0Vab1B5UGFoWWxuT0pzdktjcjJLWW11RkxhZXU1LVl6VFdGYUxpa3prOUdibjhEWlJBMzd6eEY4ODBCd0F3VzhHQjVqY0JHNG9seFpvNGdNbTJuMy1wTUZTaHNtSDdfZnVsRy1RZElvX2JuV1hDOTPSAcYBQVVfeXFMUENtYXUwamJHU1BZdXFQXzFpVjRaQlNoREtLeHhJNS1IbGRveHppRHI0UGZHcDVDbTNtYmdOemZaa1FzYUl3OTRDYWI3RVoxVHUtQVRhY1NReTk3LVJwLVp4RzlaUDlhSzc3RTExYWdVSGlYd1dBZWZiM0xjRFFONmJ2anFuQzFzOUxGS2dnUlRBRTMzSkdvYkNqSVNhQkFnN3BxMzNzWUNGdEZSOWZ6SWdYZV85dnFhcXJtb2tDcGN5Mjk5dldn?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "BANKS",
+      "clue": "Financial institutions making predictions alongside experts for futuristic technology",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI in 2027: What experts and investment banks predict - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHdmRS1hVHVXOEhFX196d081UE9oYkJkWFU4SFhzM3BTTUpDUi0zWnp1XzJEUERqb001ZkZieWtxS0NpV1ZNVmttQ0dhYnp3TXpnVUMyUHNMcUc5REV6bzIySFNwQnhJUnF3aEN4ajdMQW4zOEtPc2xEVFA2S0s4UXlVVFZNWWRXN25XQ2pZZkhhOFgycy1qU2130gGfAUFVX3lxTE1ha1hSNGdNSnNWaXJFZGtLNWM1VXUtMC1TMXNVQzZudlZOdGN0dUx3Y2pld3l0eWw1SFR4eXZ2cmJVM1JHbG5rQmJBVjB4Qzl2QnVaRmtYT2dVaHUzTVk5a2Zrc19vTzJMNlBleTBvdVFWeXNsTVViUXdOMDlWczljZlR4WE9Kdk56T2tTOXA4MDJtWU1uYjhFdGpjQ2xlQQ?oc=5",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 5,
-      "answer": "FILMS",
-      "clue": "Quiet Indian ___ that made a mark in 2026",
+      "row": 5,
+      "col": 4,
+      "answer": "INDIAN",
+      "clue": "Nationality of the quiet cinematic features marking 2026",
       "topic": "entertainment",
       "source": {
         "title": "The 'quiet' Indian films that made a mark in 2026 - BBC",
@@ -114,14 +114,14 @@
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
+      "row": 7,
       "col": 1,
-      "answer": "HOLLAND",
-      "clue": "Surname of the 30-year-old star who passed Zoe Saldana at the box office",
+      "answer": "TAMIL",
+      "clue": "Regional cinema language highlighted for top 2026 performances",
       "topic": "entertainment",
       "source": {
-        "title": "Tom Holland Becomes Highest-Grossing Actor At 30 With $15.6 Billion, Beats Zoe Saldana - NDTV",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkVWU3BQOFRGYkNNd1pLM09OSnRjUHJiV1BsQUhKTi11QXB0LU1OcUtaUThNaUtPcDcweGRKaXFCSjlJeWt6ZFd4SGpXZWxKRWdpb0ljOWV5NGhTczIxMkF5ZFo4dXEzUE5NWHBRUnpkNUtTay1EYVdGdGN1NklvVUltaHNaS05vdGp0ZmpiRkJGTnlvZFpPdVNYbk9QTV9fdGs5OU1PNmI0RE9qdXdISG9QeWJ5aWUyMHk1eFBYSTJ2UlpMX2440gHPAUFVX3lxTE91ZlhqNHRRXzRQVWhQREd3UWh1SGd6VjNWN0d4WFVkdUpOeXNkRXVBTjJSVTRKZlBOUk5ZX0N0NnFyMGN1aVlEUUVCcmFzWEhYV1lTM0V2RVlMbjJ0cEw1R1MxSWFyR1FHTmk1TnJMR2tObkxQbkFtZjV1U3R6QUloOG9nU2dWWjJlNU90d0pmbmVTRlpzWGJMR2FQejB4Ukc1MGRzZ3pHcTVRa3RpTDBDbi1jcWRENmZ4clpsS1l4Y0pfZnA3V245LWY3bXdOdw?oc=5",
+        "title": "The 10 Best Tamil Film Performances of 2026 - The Hollywood Reporter India",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUC0tVVFzSks5WkF1blhtcGppU3dUdW9lbG9hSEluVE1CN1M4WmVYZTNSUjBDM00yMUJJajdKT0o4SDB0WlhjZXF6TzNRVUVjSnAzd09OZkc1WWJNdk9nWHYyN0UyRVR1dVBLQld4RVhEbjI0M3U4RkVWQmg1eUlZN0lISzcwSEJ5cHdNT1dOcUJlS3Y2WWlaV0JSbnF5Q0I00gGuAUFVX3lxTE5CX0h5S21zU3dQQmt3S2I0dlVxaXBXOUxKWEgtOFJWa19PUmhQdzQ3UlVKSmJwUzdLTTNSQnZEVTlEYU5pUmtfNF9pUjcweDJhdXdFT1NrOS1ua1B2WjZMdFhROGV0ZzJBdk1XQml4M1BmSktwTHVGbmRfeHI0YXk4b0NZMHhDb09qcVk2NDlJdnlCaHA5aHNNTHBYSnV5bml2R0FtbmNIaHlSN0ZQQQ?oc=5",
         "published_date": "2026-12-30"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "ACTOR"
+          "word": "1A",
+          "guess": "NCERT"
         },
         {
           "word": "2D",
-          "guess": "BILLS"
+          "guess": "CHIP"
         },
         {
           "word": "3A",
           "guess": ""
         },
         {
-          "word": "4A",
-          "guess": "CACTI"
+          "word": "4D",
+          "guess": "MANILA"
         },
         {
           "word": "5D",
-          "guess": "INDIAN"
+          "guess": "CACTI"
         },
         {
-          "word": "6A",
-          "guess": ""
+          "word": "6D",
+          "guess": "BANKS"
         },
         {
           "word": "7A",
-          "guess": "FILMS"
+          "guess": "INDIAN"
         },
         {
           "word": "8A",
-          "guess": "HOLLAND"
+          "guess": "TAMIL"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "ACTOR"
-        },
-        {
-          "word": "5D",
-          "guess": "INDIAN"
-        },
-        {
-          "word": "6A",
-          "guess": ""
-        },
-        {
-          "word": "7A",
+          "word": "3A",
           "guess": "FILMS"
         },
         {
+          "word": "7A",
+          "guess": "INDIAN"
+        },
+        {
           "word": "8A",
-          "guess": "HOLLAND"
+          "guess": "TAMIL"
+        },
+        {
+          "word": "1A",
+          "guess": "NCERT"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "CHIP"
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "4D",
+          "guess": "MANILA"
         },
         {
-          "word": "4A",
+          "word": "5D",
           "guess": "CACTI"
+        },
+        {
+          "word": "6D",
+          "guess": "BANKS"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "2D",
-          "guess": "BILLS"
-        },
-        {
-          "word": "3A",
           "guess": "CHIP"
         },
         {
-          "word": "1D",
+          "word": "6D",
+          "guess": "BANKS"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "4A",
-          "guess": "CACTI"
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "MANILA"
         },
         {
           "word": "5D",
-          "guess": "INDIAN"
-        },
-        {
-          "word": "6A",
-          "guess": "DARKNESS"
+          "guess": "CACTI"
         },
         {
           "word": "7A",
-          "guess": "FILMS"
+          "guess": "INDIAN"
         },
         {
           "word": "8A",
-          "guess": "HOLLAND"
+          "guess": "TAMIL"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     }
   ]
 }

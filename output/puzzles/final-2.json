@@ -2,28 +2,28 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-31",
   "grid": [
-    "#####N###",
-    "###SUPER#",
-    "#W#Y#R###",
-    "#E#D#####",
-    "#RANKINGS",
-    "#W#E##I#T",
-    "#U#Y##N#A",
-    "#L####O#R",
-    "AFCON###C"
+    "######K##",
+    "##NVIDIA#",
+    "######T##",
+    "####N#C##",
+    "#S#FARHAN",
+    "#T##N#E#I",
+    "#ASIA#N#N",
+    "#R######O",
+    "#CRICKET#"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 6,
-      "answer": "NPR",
-      "clue": "News outlet that called 2026 the year AI became impossible to ignore",
-      "topic": "current_affairs",
+      "col": 7,
+      "answer": "KITCHEN",
+      "clue": "Culinary room visited due to cinematic inspiration",
+      "topic": "entertainment",
       "source": {
-        "title": "2026 was the year that AI became impossible to ignore - NPR",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lT3QwX1NVV3dxdWlyZmstZ1NmVzJ1MVF0QV96M0QwamtMS3pPTUN2NlZ6OXdUNmplWU02c2poWmFScWJISFZfbWp2Ml9HS2pERXBRZE1SUW1nOEJYRTk1Y2xYZzNaMW1SYlBqQQ?oc=5",
+        "title": "Side quest: A Bollywood film sent me to the kitchen - Scroll.in",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3Vab09GOTVpVXBRblZqZmJ0SWhNZnI5ZEQ1TmZMXzJ5VmZxOFRjUFdNbUlfb2huS3hrd0NDTDhFVE5feXRQQ1dfT0NHNHRpeGpEa09oVnl3Q0REdll2TVE1YmVmWGMyb0FFUWtUZHNSd3Z3YzhvOVRUMTMtbmxjMnAtWTRPR1Z5MlFXZdIBkAFBVV95cUxNcnl2NDdZWm51WXRjRVNjdWJ0TU5DUnUxNlJLRUZ3RHZqZVZGTnUtZlNQbWNnTTZYMkRQcE5FVEZrWVdvaTcydThsOFhkVnNzakt4VmZnTWp1TWl0VnRJTFlETExneF9fSHFvSVRZSjcwTkIxWUdHQzdUWkNoVjZZSGFaYmxZd0F5aERrV3ZfRjQ?oc=5",
         "published_date": "2026-12-31"
       }
     },
@@ -31,23 +31,9 @@
       "id": "2A",
       "direction": "across",
       "row": 2,
-      "col": 4,
-      "answer": "SUPER",
-      "clue": "Word that turns El Niño into the 2026 weather story",
-      "topic": "other",
-      "source": {
-        "title": "Recap 2026: Weather stories from the year of the super El Niño - Down To Earth",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWN4X0kzSGc0eXJ5NHhrRzNHcld2M3VjYVRON3J3bFM5VzZCamlqUExwOG1uZ2VRemdxN2M4UlZRd2tHZkhXWnM4WE9FcWpHQTV3VTNTaTZaYTh0UVZaQUtHR1JMZ01tNUc1WmgwUjEtT0p5S0prLW8xd245R0psVFZuakJab3lvUGFUcGFkcEJ1cUFrWVhpd0Z0QlpRMG03WTFReVN4UnV0LXJZY1hYdHkzczFycUVmczA3eDFRUjNfUDFrc3fSAdMBQVVfeXFMTk4xU09MQkNjLWpGX3A2NC02ZkRCOEQzQUZrekxKWUV6RmQ2VlJoNG1oRE5vMWJHaXQwUVBXUy1mcVVvZ2d2Z3NWMW91LVR3czFSNm5XZEVscGQzeXlxdXNfN0JfVnEzSkl2QURyRG1leG16TVJUTlhhbkstV3pueGhLRF9Cdk13TXJZSk9EYjNXOVNWT2JXb0t2UnhXQ29GUXpIalEwUzVQZG1lc0JuR1JIOHJROWtrSV9RYTNaYVlpeTl6UUdocGp3WDNIRHdDUzEwSQ?oc=5",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 4,
-      "answer": "SYDNEY",
-      "clue": "Australian city where ESDS began operating its AI cluster",
+      "col": 3,
+      "answer": "NVIDIA",
+      "clue": "Chip maker providing thousands of units for an Aussie cluster",
       "topic": "current_affairs",
       "source": {
         "title": "ESDS Software Begins Sydney AI Cluster Operations With 8,208 NVIDIA GPUs - Kotak Neo",
@@ -58,52 +44,24 @@
     {
       "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 2,
-      "answer": "WERWULF",
-      "clue": "CBFC-denied horror film whose title is an archaic spelling of 'werewolf'",
+      "row": 4,
+      "col": 5,
+      "answer": "NANA",
+      "clue": "Iconic voice celebrated at 76 with three national honors",
       "topic": "entertainment",
       "source": {
-        "title": "CBFC denies certification to Hollywood film 'Werwulf' over multiple guideline violations - The Hindu",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbFJEWGRaRTFTRzBXQlZXcVZVMEFTMW5JYjdJUFNlQjVmOVlGajh2bURXNkxDTnFFSFFzejNzNS1odnUtUDk3QWtRcHhFNGJteG12UDNuRGlhMk5YVjNmRVdTeFpBd1N0Q0tsVkVBTUJ4blJQMEoyT2JlakdIc285aDRvdDdENWpYTmlWMDVuSXJOTXFxS2VKdlN0TWtDQUlQSXBtVmZVckFEZ015cFFMQ25Yb1lyQ19LdWVCcXZHQUNNRlVRUFZJVFNPWTVEQ21JODZBekN3akNqbjZhMzE0YVNCZDRXSknSAe4BQVVfeXFMTUNtcmk2eTlZbGxDMExVVzFsM2taWk0yam5HMDhha0JHZElaa0tNZVpWeTNlMFRGWmJ6STFNZXpKTjlCal84amlLOS15c0FUeEtCSl9uTUV1NzFXQlFzSUJJZFRQYTdjaXptampuZFFudkNKNk9teVB0ZlplN2lRcUNUOW5lbmQtUkFLbTViODRTd010azZnWkZfNEdTbXg2Skw4Z0tpZDNzYVQ3V2VidHdOWGJQbnJ4UlBsSFN6LWlSR1JxLUNCNFlnWDhvQlhPWEgwaUdoVXc4dGJXaFVYMGVtQ1g0dWZkaWtCUEtGZw?oc=5",
+        "title": "Three National Film Awards, One Iconic Voice: Remembering Nana Patekar At 76 - BW Marketing World",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMVJ4VU5YMnpfVHJxdXJIeVZrMGNBclhLaW9jSWQ2WU5nbGpMdTNsTzh6bTZ0TUxaQUFNLTR0eUhPZ19BM3dkbzlRQmFVVTZMeGZrQWRFQ0xEZzJIVFAxY281azd4WUZRWURHU21nUXhHV1NQWE4xbjFPNDN5ZlJNaHU4d2YwenlmMjNQUG41NjYxLWlTckFialpiTUMyRlNSLVNSTlA2T3JSQUQ5ZTNwVVRQVjVvTHk4X0FpRS1QNA?oc=5",
         "published_date": "2026-12-31"
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
+      "id": "4D",
+      "direction": "down",
       "row": 5,
       "col": 2,
-      "answer": "RANKINGS",
-      "clue": "ICC tables where Farhan's ambition earned him a top spot",
-      "topic": "sports",
-      "source": {
-        "title": "Farhan’s big ambitions rewarded with top Rankings spot - ICC",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0hFcXdrVWp4cFpXM3BvczVyYkQ1VndjVndQRHhjeDItWDZ5Q1VvcWpoTGpfODVoNkdobG15VWYyZng1Nmtya0xOc2hoUUVnVkRWM0xTRkdjc0RHYnN2QTNDRkV1UDBFM3dycDBDQWxKQ1RRbHVWak84Z0U1UURsTFByb2MwM09aYTI2WDROY1k?oc=5",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 5,
-      "col": 7,
-      "answer": "NINO",
-      "clue": "Second word in the Spanish name for the Pacific warming pattern shaping 2026's weather",
-      "topic": "other",
-      "source": {
-        "title": "Recap 2026: Weather stories from the year of the super El Niño - Down To Earth",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWN4X0kzSGc0eXJ5NHhrRzNHcld2M3VjYVRON3J3bFM5VzZCamlqUExwOG1uZ2VRemdxN2M4UlZRd2tHZkhXWnM4WE9FcWpHQTV3VTNTaTZaYTh0UVZaQUtHR1JMZ01tNUc1WmgwUjEtT0p5S0prLW8xd245R0psVFZuakJab3lvUGFUcGFkcEJ1cUFrWVhpd0Z0QlpRMG03WTFReVN4UnV0LXJZY1hYdHkzczFycUVmczA3eDFRUjNfUDFrc3fSAdMBQVVfeXFMTk4xU09MQkNjLWpGX3A2NC02ZkRCOEQzQUZrekxKWUV6RmQ2VlJoNG1oRE5vMWJHaXQwUVBXUy1mcVVvZ2d2Z3NWMW91LVR3czFSNm5XZEVscGQzeXlxdXNfN0JfVnEzSkl2QURyRG1leG16TVJUTlhhbkstV3pueGhLRF9Cdk13TXJZSk9EYjNXOVNWT2JXb0t2UnhXQ29GUXpIalEwUzVQZG1lc0JuR1JIOHJROWtrSV9RYTNaYVlpeTl6UUdocGp3WDNIRHdDUzEwSQ?oc=5",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 9,
       "answer": "STARC",
-      "clue": "Surname of the Australian fast bowler who may retire from white-ball cricket after 2027",
+      "clue": "Bowler doubting his limited-overs career past 2027",
       "topic": "sports",
       "source": {
         "title": "Starc not expecting to play white-ball cricket beyond 2027 World Cup - Cricbuzz",
@@ -112,16 +70,58 @@
       }
     },
     {
-      "id": "7A",
+      "id": "5A",
       "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "AFCON",
-      "clue": "Name of Africa's national-team football championship featured in 2027 previews",
+      "row": 5,
+      "col": 4,
+      "answer": "FARHAN",
+      "clue": "Player whose big ambitions reached the top ICC position",
       "topic": "sports",
       "source": {
-        "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbkJERXBXYUhWbHhSUFhBUWpMMU1aNUhOa1BtcUVIRDQ1R1ZLYnJ1TUtTSlE3dGpfNGdPZlpjYzRkNHJDQlhabU5vV3ZmUjRiQTZrc0NfUEJrU0NkZ0J1OUIwYTV3WkxlVHBPbmVsZzI3VmU0dVRxeFZWS28taGc1Ti15OFRRNmhMeVVjTWNNeHd6WXdjQmxwTzJ2UWtoOU5MVG9JeFRBZWpYQdIBrwFBVV95cUxQXzNpVFlTV2sxSmo5SGhCZlJPNU4xLXczdVNQblpMb1BDX3JELXhMMGtzRUFRSzc3dURGeHYwdzN3TFZ4QkRrNHIxbDA1NU1uMlV6bDd1ZFZzbWIxOXZLc0dEZE9FUk9HNFVPa1p4SnBKNUhoMjNDWDZNSXhuTDVpZHROajFVZGlob3A5OHFVeVFkc0ZsT3doaVR2aHQ0bU1EeWdVVThhc0FWeUNEMVhv?oc=5",
+        "title": "Farhan’s big ambitions rewarded with top Rankings spot - ICC",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0hFcXdrVWp4cFpXM3BvczVyYkQ1VndjVndQRHhjeDItWDZ5Q1VvcWpoTGpfODVoNkdobG15VWYyZng1Nmtya0xOc2hoUUVnVkRWM0xTRkdjc0RHYnN2QTNDRkV1UDBFM3dycDBDQWxKQ1RRbHVWak84Z0U1UURsTFByb2MwM09aYTI2WDROY1k?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "NINO",
+      "clue": "Climatic phenomenon dominating weather stories",
+      "topic": "other",
+      "source": {
+        "title": "Recap 2026: Weather stories from the year of the super El Niño - Down To Earth",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWN4X0kzSGc0eXJ5NHhrRzNHcld2M3VjYVRON3J3bFM5VzZCamlqUExwOG1uZ2VRemdxN2M4UlZRd2tHZkhXWnM4WE9FcWpHQTV3VTNTaTZaYTh0UVZaQUtHR1JMZ01tNUc1WmgwUjEtT0p5S0prLW8xd245R0psVFZuakJab3lvUGFUcGFkcEJ1cUFrWVhpd0Z0QlpRMG03WTFReVN4UnV0LXJZY1hYdHkzczFycUVmczA3eDFRUjNfUDFrc3fSAdMBQVVfeXFMTk4xU09MQkNjLWpGX3A2NC02ZkRCOEQzQUZrekxKWUV6RmQ2VlJoNG1oRE5vMWJHaXQwUVBXUy1mcVVvZ2d2Z3NWMW91LVR3czFSNm5XZEVscGQzeXlxdXNfN0JfVnEzSkl2QURyRG1leG16TVJUTlhhbkstV3pueGhLRF9Cdk13TXJZSk9EYjNXOVNWT2JXb0t2UnhXQ29GUXpIalEwUzVQZG1lc0JuR1JIOHJROWtrSV9RYTNaYVlpeTl6UUdocGp3WDNIRHdDUzEwSQ?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ASIA",
+      "clue": "Regional cup included in the 2027 cricket slate",
+      "topic": "sports",
+      "source": {
+        "title": "India Cricket Team Full Schedule 2027: Tests, ODIs, IPL, Asia Cup and World Cup - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV0Y1akM1V1MzMkFERFFiSEhuMWcwOFgyYWxZMGNzekpyVFRnbkszMlBBc2pnM3VFSVVlNTRJUjlUcnRyNkYzYy04NmxyQTJZVVUtYU1NekFfLUhRVmxRWlVJWThvUWpjdFlON0FpQVRSTXpwRGoweGNJb0pmZ2lteGJUOS13Zk05Yk5CT2FJazJUZU1sb1N5Q2FkOUFMckUxWVhEUFJURGNZcDBqR2Y4RWxpRHNLTVllbGZHSi1sdEtfcFhtdzJPNWdIM1pYSF9OSDVsejJVLV9VNk9kRVRFNkFMZC1KcmV4WVZSeFFB0gHzAUFVX3lxTE1hZkpvaHl1R3hMRnBzcUZ4UzhBdHNQNEdmMmpTenotRzRmLUFSSEo0NmVKTThrNUpiRHZLZXVTVGRWa09oaVNBWEp4QTFFZGRsenhzdnJmdVdGNFBCV1R4YnUwdEpqejRXcU1XSzByRk05N1p0cmdQdjFlcmd6RWhITVlLaU53d3VibnVFRUtKYVVSa1VnZVpPNmY1VXUxWDBDMHdOc1Fsa2kxOUJUU1dHRkx5MlBuMEpYNWdfMmJjTVotS21nRmJBaGZTU255bk5xREp0OVd5Z2JydUowd1F1elhLMlVDdnhLcEcyYUFoNkc3aw?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CRICKET",
+      "clue": "Sport associated with Starc and the 2027 World Cup",
+      "topic": "sports",
+      "source": {
+        "title": "Starc not expecting to play white-ball cricket beyond 2027 World Cup - Cricbuzz",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLWoxVXVGZVBRTVZKR1pZcnRMSzFPUTJRbEtmOTBJYzBPX1U1a0w4TXZfcTljYmhQdGdtbEc5NEtGZTVLaDJ2NW5zclFzY2tQX0RIOHJrUEFFazgxa2J4eEJCdVhKUW1HblZnSUpwR3FveTRGQkM4QkxOQmxYMVExSll1ZHpiVnB5REZ6M3llb3lHT3E3MWZJeC16TGEtODFrcjM3S3Zhb0ZZSURzRDVVNGFUYUdNUnAzR0EtXzNkdmw5Q00?oc=5",
         "published_date": "2026-12-31"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4A",
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "5A",
+          "guess": "FARHAN"
         },
         {
           "word": "7A",
-          "guess": "AFCON"
+          "guess": "ASIA"
+        },
+        {
+          "word": "8A",
+          "guess": "CRICKET"
         },
         {
           "word": "1D",
-          "guess": "NPR"
+          "guess": "KITCHEN"
         },
         {
           "word": "2A",
           "guess": ""
         },
         {
-          "word": "2D",
-          "guess": "SYDNEY"
-        },
-        {
           "word": "3D",
-          "guess": "WERWULF"
-        },
-        {
-          "word": "5D",
-          "guess": "NINO"
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 5
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "3D",
-          "guess": "WERWULF"
-        },
-        {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "2A",
-          "guess": "SUPER"
-        },
-        {
-          "word": "2D",
-          "guess": "SYDNEY"
-        },
-        {
-          "word": "4A",
-          "guess": "RANKINGS"
-        },
-        {
-          "word": "5D",
-          "guess": "NINO"
+          "guess": "NANA"
         },
         {
           "word": "6D",
-          "guess": ""
-        },
-        {
-          "word": "7A",
-          "guess": "AFCON"
+          "guess": "NINO"
         }
       ],
       "gave_up": false,
       "words_solved": 6
     },
     {
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "DDN"
-        },
-        {
-          "word": "2D",
-          "guess": "SYDNEY"
-        },
-        {
-          "word": "2A",
-          "guess": "SUPER"
+          "guess": "KITCHEN"
         },
         {
           "word": "3D",
-          "guess": "WERWULF"
+          "guess": "NANA"
         },
         {
-          "word": "4A",
-          "guess": ""
+          "word": "2A",
+          "guess": "NVIDIA"
         },
         {
-          "word": "5D",
-          "guess": ""
-        },
-        {
-          "word": "6D",
+          "word": "4D",
           "guess": "STARC"
         },
         {
+          "word": "5A",
+          "guess": "FARHAN"
+        },
+        {
+          "word": "6D",
+          "guess": "NINO"
+        },
+        {
           "word": "7A",
-          "guess": "AFCON"
+          "guess": "ASIA"
+        },
+        {
+          "word": "8A",
+          "guess": "CRICKET"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "1D",
+          "guess": "KITCHEN"
+        },
+        {
+          "word": "3D",
+          "guess": "NANA"
+        },
+        {
+          "word": "4D",
+          "guess": "STARC"
+        },
+        {
+          "word": "5A",
+          "guess": "FARHAN"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "8A",
+          "guess": "CRICKET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
     }
   ]
 }
