@@ -1,0 +1,190 @@
+[
+  {
+    "round": 1,
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-25",
+    "policy_version_used": 0,
+    "clue_difficulty_used": 3,
+    "topic_targets_used": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "avg_solved": 6.0,
+    "target_error": 1,
+    "personas_in_target_band": 2,
+    "topic_solve_rates": {
+      "sports": 0.78,
+      "entertainment": 0.83,
+      "current_affairs": 0.67,
+      "other": null
+    },
+    "changes_for_next_round": [
+      "Increase clue difficulty slightly from 3 to 4 to make current affairs clues marginally more challenging, thereby lowering the top score.",
+      "Avoid hyper-specific proper nouns like 'PATIL' in sports to help the sports fan maintain a steady solve rate."
+    ],
+    "next_policy_version": 1
+  },
+  {
+    "round": 2,
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-26",
+    "policy_version_used": 1,
+    "clue_difficulty_used": 4,
+    "topic_targets_used": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "scores": {
+      "sports_fan": 3,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": true,
+      "current_affairs_fan": false
+    },
+    "avg_solved": 3.67,
+    "target_error": 5,
+    "personas_in_target_band": 1,
+    "topic_solve_rates": {
+      "sports": 0.22,
+      "entertainment": 0.83,
+      "current_affairs": 0.6,
+      "other": 0.5
+    },
+    "changes_for_next_round": [
+      "Lower clue_difficulty from 4 to 3 to make clues more direct and accessible.",
+      "Ajust topic targets to ensure a better mix of highly recognizable terms across sports and entertainment.",
+      "Add a guideline explicitly avoiding obscure surnames or proper nouns as crossword answers to prevent early quitting."
+    ],
+    "next_policy_version": 2
+  },
+  {
+    "round": 3,
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-27",
+    "policy_version_used": 2,
+    "clue_difficulty_used": 3,
+    "topic_targets_used": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "scores": {
+      "sports_fan": 8,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 8
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "avg_solved": 7.33,
+    "target_error": 4,
+    "personas_in_target_band": 1,
+    "topic_solve_rates": {
+      "sports": 0.93,
+      "entertainment": 1.0,
+      "current_affairs": 1.0,
+      "other": 0.67
+    },
+    "changes_for_next_round": [
+      "Increase clue difficulty slightly from 3 to 4 to reduce the solve counts down to the 5-6 target range.",
+      "Diversify topic distribution strictly according to targets, ensuring sports does not dominate the puzzle."
+    ],
+    "next_policy_version": 3
+  },
+  {
+    "round": 4,
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-28",
+    "policy_version_used": 3,
+    "clue_difficulty_used": 4,
+    "topic_targets_used": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "avg_solved": 5.67,
+    "target_error": 1,
+    "personas_in_target_band": 2,
+    "topic_solve_rates": {
+      "sports": 0.78,
+      "entertainment": 0.5,
+      "current_affairs": 0.67,
+      "other": 0.83
+    },
+    "changes_for_next_round": [
+      "Strictly adhere to the topic targets of 2 sports, 2 entertainment, 2 current affairs, and 2 other words to prevent any topic skew.",
+      "Increase clue accessibility slightly for entertainment and current affairs by avoiding overly localized proper nouns or niche regional cinematic references.",
+      "Maintain clue difficulty at 4 but refine clues to rely on universally understood synonyms rather than obscure contextual trivia."
+    ],
+    "next_policy_version": 4
+  },
+  {
+    "round": 5,
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-29",
+    "policy_version_used": 4,
+    "clue_difficulty_used": 4,
+    "topic_targets_used": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "avg_solved": 6.67,
+    "target_error": 2,
+    "personas_in_target_band": 1,
+    "topic_solve_rates": {
+      "sports": 1.0,
+      "entertainment": 0.67,
+      "current_affairs": 0.83,
+      "other": null
+    },
+    "changes_for_next_round": [
+      "Increase clue_difficulty to 5 to make straightforward clues slightly more challenging and bring high scores down closer to the 5-6 target.",
+      "Strictly forbid hyper-localized or regional qualifiers in clues (like 'Bengali') that obscure universally understood terms, as seen in the universal miss on 7D.",
+      "Maintain balanced topic targets and crisp, concise guidelines."
+    ],
+    "next_policy_version": 5
+  }
+]

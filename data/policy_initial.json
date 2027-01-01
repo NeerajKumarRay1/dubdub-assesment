@@ -1,0 +1,21 @@
+{
+  "version": 0,
+  "topic_targets": {
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2,
+    "other": 2
+  },
+  "clue_difficulty": 3,
+  "headline_solvable_ratio": 0.5,
+  "preferred_word_length": {
+    "min": 4,
+    "max": 8
+  },
+  "clue_guidelines": [
+    "Write crisp, fair news-crossword clues grounded directly in the article.",
+    "Avoid overly obscure proper nouns; favor recognizable news nouns and verbs.",
+    "Keep clues concise (under 14 words) and never include the answer word."
+  ],
+  "notes": "Neutral starting policy before any player feedback."
+}
