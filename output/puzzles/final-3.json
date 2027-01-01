@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#########",
+    "###CHIP##",
+    "######A##",
+    "######C##",
+    "####PATH#",
+    "###B#L###",
+    "#ODI#BOWL",
+    "###L#U###",
+    "##CLIMATE"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "CHIP",
+      "clue": "Tiny component at the center of Trump's AI-export decision",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump hesitates to sign AI chip export bill: 'We'll see.' - Mashable",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96UFZQRmNGSGczSDUtMEpXZF8tMk50ZEhXWUxDM0ZjNnZjOWNnNGRVYmVJaFRwY0JwRFgtNWMwWEJpVGpKMDlfWDE3SFY2LUQ4RzVYUDN5NW1ad1JGMnhISVQ0ZGVUUS1USDNrTEdsN29Gc3o1UTJjeWFDLXQ?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "PACT",
+      "clue": "Possible US-China safety agreement prompted by Beijing's AI-model proposal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "PATH",
+      "clue": "Route Kanitkar maps out for India's 2027 World Cup campaign",
+      "topic": "sports",
+      "source": {
+        "title": "Kanitkar outlines India’s path to 2027 Men's Cricket World Cup - ICC",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFdSTXk0Rkh1Mmk4WE5zWmRkU2w5VUdDdUVwYVVBRnhDY1JlNnQ3Y0t2c1F0N2RHaEt0Zm84TW9xbURZVDB6cFE5Z3p3Vng5LTA2Z3EwMHRHTUFjaE1EenNXRmV4UGtRWFR5ampIRHJnbWxDcE5IazB2RXhCUDVERWZGMmVzc01iTjh4MmpZTy1aOVprb1ZlZl9EY3lSQVNTOVg4REkzY0tBOEJZRXR1Mm51Z0F3bDZ4cl9WYWZscFAwYWF2REVfMXItMGhoamM?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "ALBUM",
+      "clue": "The Who's first studio release in almost eight years",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Who to return with first album in nearly eight years in 2027 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WT2U3TldvcVVPVFJvSE9jUzB0dEEyamIyUldDZDdtZkZEXzRuZTBBTF9DcVIyN1lWVExrbTBzRlNVbVVTN2g0OUJHRmQwWWMyZUU4SFRTQXBsVkU?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "BILL",
+      "clue": "Proposed law on AI-chip exports that Trump has yet to sign",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump hesitates to sign AI chip export bill: 'We'll see.' - Mashable",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96UFZQRmNGSGczSDUtMEpXZF8tMk50ZEhXWUxDM0ZjNnZjOWNnNGRVYmVJaFRwY0JwRFgtNWMwWEJpVGpKMDlfWDE3SFY2LUQ4RzVYUDN5NW1ad1JGMnhISVQ0ZGVUUS1USDNrTEdsN29Gc3o1UTJjeWFDLXQ?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ODI",
+      "clue": "Three-letter format of India's first one-day international against Zimbabwe",
+      "topic": "sports",
+      "source": {
+        "title": "New year, same intensity: Kohli, Iyer sweat in Eden Gardens nets as India gears up for first ODI against Zimbabwe - Deccan Herald",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHJJVmpVeWtMdDJ0WHdBcGVpSHVfY2NhLUlkU2tyRDdFSzRVWGhlQ1k2Ti02b2YwdjBZbTRtUnlLLWN5R3otRC1ReHlTaldtS1RSMmFkeHJ0NGZrTlNUaUtMNVVkVWdZb1J3Z2tjWWxuaktJV3BUNDEzb2tyaW12YVkxTDhzYUFpdC1ZTXp3?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "BOWL",
+      "clue": "Postseason college-football game, often named for its sponsor",
+      "topic": "sports",
+      "source": {
+        "title": "Bowl game schedule today: Previewing the College Football Playoff matchups on Jan. 1 - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1hlcUdEaWh4OURJWHoxek9oR2JVMnpQMjhKdjExcjRFcm1jVkFCTV9RLUdWR1JfZ0NBdzVhSXNuZ2dpU0NlVFhSLWZZcU1zVWtnYm02QmhzM3dDeWtMNHlGWTR4UGt1bFItTlVYSXdFYXdKeldsak1NLTZVOG1rRjB1QkVMbU1hdjhvaUtWUjJSLXphZjU1VUtaZFVwNVgxdksxZDdpb2lXU2dMcklFdFZKX2hCT3M?oc=5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "CLIMATE",
+      "clue": "Planet-wide warming crisis the Guardian asks how to fix by 2050",
+      "topic": "other",
+      "source": {
+        "title": "Could we fix the climate crisis by 2050? This is what it would take - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "PATH"
+        },
+        {
+          "word": "6A",
+          "guess": "ODI"
+        },
+        {
+          "word": "7A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "1A",
+          "guess": "CHIP"
+        },
+        {
+          "word": "2D",
+          "guess": "PACT"
+        },
+        {
+          "word": "4D",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "5D",
+          "guess": "CHIP"
+        },
+        {
+          "word": "8A",
+          "guess": "CLIMATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "1A",
+          "guess": "CHIP"
+        },
+        {
+          "word": "2D",
+          "guess": "PACT"
+        },
+        {
+          "word": "3A",
+          "guess": "PATH"
+        },
+        {
+          "word": "5D",
+          "guess": "BILL"
+        },
+        {
+          "word": "6A",
+          "guess": "ODI"
+        },
+        {
+          "word": "7A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "8A",
+          "guess": "CLIMATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHIP"
+        },
+        {
+          "word": "2D",
+          "guess": "PACT"
+        },
+        {
+          "word": "5D",
+          "guess": "CHIP"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "6A",
+          "guess": "ODI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "CLIMATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

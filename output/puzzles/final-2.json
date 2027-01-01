@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#####N###",
+    "###SUPER#",
+    "#W#Y#R###",
+    "#E#D#####",
+    "#RANKINGS",
+    "#W#E##I#T",
+    "#U#Y##N#A",
+    "#L####O#R",
+    "AFCON###C"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "NPR",
+      "clue": "News outlet that called 2026 the year AI became impossible to ignore",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2026 was the year that AI became impossible to ignore - NPR",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lT3QwX1NVV3dxdWlyZmstZ1NmVzJ1MVF0QV96M0QwamtMS3pPTUN2NlZ6OXdUNmplWU02c2poWmFScWJISFZfbWp2Ml9HS2pERXBRZE1SUW1nOEJYRTk1Y2xYZzNaMW1SYlBqQQ?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "SUPER",
+      "clue": "Word that turns El Niño into the 2026 weather story",
+      "topic": "other",
+      "source": {
+        "title": "Recap 2026: Weather stories from the year of the super El Niño - Down To Earth",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWN4X0kzSGc0eXJ5NHhrRzNHcld2M3VjYVRON3J3bFM5VzZCamlqUExwOG1uZ2VRemdxN2M4UlZRd2tHZkhXWnM4WE9FcWpHQTV3VTNTaTZaYTh0UVZaQUtHR1JMZ01tNUc1WmgwUjEtT0p5S0prLW8xd245R0psVFZuakJab3lvUGFUcGFkcEJ1cUFrWVhpd0Z0QlpRMG03WTFReVN4UnV0LXJZY1hYdHkzczFycUVmczA3eDFRUjNfUDFrc3fSAdMBQVVfeXFMTk4xU09MQkNjLWpGX3A2NC02ZkRCOEQzQUZrekxKWUV6RmQ2VlJoNG1oRE5vMWJHaXQwUVBXUy1mcVVvZ2d2Z3NWMW91LVR3czFSNm5XZEVscGQzeXlxdXNfN0JfVnEzSkl2QURyRG1leG16TVJUTlhhbkstV3pueGhLRF9Cdk13TXJZSk9EYjNXOVNWT2JXb0t2UnhXQ29GUXpIalEwUzVQZG1lc0JuR1JIOHJROWtrSV9RYTNaYVlpeTl6UUdocGp3WDNIRHdDUzEwSQ?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "SYDNEY",
+      "clue": "Australian city where ESDS began operating its AI cluster",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ESDS Software Begins Sydney AI Cluster Operations With 8,208 NVIDIA GPUs - Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDlXNlRKcXNyUVd0VFFhcXZCRzkxLTBTXzdLS1N3V2F4SG1VMnpzVnNjd1FyRFAyeGhDY3I1aVYzUGIwM0pMaWFNa19QRDRUZktpa09fYmw4dndJRU9xRUM0VERjYkJvMjA1aEpmcU52MzJGZWZpMmMyY2dMX0dOVFFzWjByZW5WMEszNGFBclRNYnhlc0lfbkxUZFkzOHRmbW9xX18tWXZlX2J4bmc?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "WERWULF",
+      "clue": "CBFC-denied horror film whose title is an archaic spelling of 'werewolf'",
+      "topic": "entertainment",
+      "source": {
+        "title": "CBFC denies certification to Hollywood film 'Werwulf' over multiple guideline violations - The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbFJEWGRaRTFTRzBXQlZXcVZVMEFTMW5JYjdJUFNlQjVmOVlGajh2bURXNkxDTnFFSFFzejNzNS1odnUtUDk3QWtRcHhFNGJteG12UDNuRGlhMk5YVjNmRVdTeFpBd1N0Q0tsVkVBTUJ4blJQMEoyT2JlakdIc285aDRvdDdENWpYTmlWMDVuSXJOTXFxS2VKdlN0TWtDQUlQSXBtVmZVckFEZ015cFFMQ25Yb1lyQ19LdWVCcXZHQUNNRlVRUFZJVFNPWTVEQ21JODZBekN3akNqbjZhMzE0YVNCZDRXSknSAe4BQVVfeXFMTUNtcmk2eTlZbGxDMExVVzFsM2taWk0yam5HMDhha0JHZElaa0tNZVpWeTNlMFRGWmJ6STFNZXpKTjlCal84amlLOS15c0FUeEtCSl9uTUV1NzFXQlFzSUJJZFRQYTdjaXptampuZFFudkNKNk9teVB0ZlplN2lRcUNUOW5lbmQtUkFLbTViODRTd010azZnWkZfNEdTbXg2Skw4Z0tpZDNzYVQ3V2VidHdOWGJQbnJ4UlBsSFN6LWlSR1JxLUNCNFlnWDhvQlhPWEgwaUdoVXc4dGJXaFVYMGVtQ1g0dWZkaWtCUEtGZw?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "RANKINGS",
+      "clue": "ICC tables where Farhan's ambition earned him a top spot",
+      "topic": "sports",
+      "source": {
+        "title": "Farhan’s big ambitions rewarded with top Rankings spot - ICC",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0hFcXdrVWp4cFpXM3BvczVyYkQ1VndjVndQRHhjeDItWDZ5Q1VvcWpoTGpfODVoNkdobG15VWYyZng1Nmtya0xOc2hoUUVnVkRWM0xTRkdjc0RHYnN2QTNDRkV1UDBFM3dycDBDQWxKQ1RRbHVWak84Z0U1UURsTFByb2MwM09aYTI2WDROY1k?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "NINO",
+      "clue": "Second word in the Spanish name for the Pacific warming pattern shaping 2026's weather",
+      "topic": "other",
+      "source": {
+        "title": "Recap 2026: Weather stories from the year of the super El Niño - Down To Earth",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWN4X0kzSGc0eXJ5NHhrRzNHcld2M3VjYVRON3J3bFM5VzZCamlqUExwOG1uZ2VRemdxN2M4UlZRd2tHZkhXWnM4WE9FcWpHQTV3VTNTaTZaYTh0UVZaQUtHR1JMZ01tNUc1WmgwUjEtT0p5S0prLW8xd245R0psVFZuakJab3lvUGFUcGFkcEJ1cUFrWVhpd0Z0QlpRMG03WTFReVN4UnV0LXJZY1hYdHkzczFycUVmczA3eDFRUjNfUDFrc3fSAdMBQVVfeXFMTk4xU09MQkNjLWpGX3A2NC02ZkRCOEQzQUZrekxKWUV6RmQ2VlJoNG1oRE5vMWJHaXQwUVBXUy1mcVVvZ2d2Z3NWMW91LVR3czFSNm5XZEVscGQzeXlxdXNfN0JfVnEzSkl2QURyRG1leG16TVJUTlhhbkstV3pueGhLRF9Cdk13TXJZSk9EYjNXOVNWT2JXb0t2UnhXQ29GUXpIalEwUzVQZG1lc0JuR1JIOHJROWtrSV9RYTNaYVlpeTl6UUdocGp3WDNIRHdDUzEwSQ?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "STARC",
+      "clue": "Surname of the Australian fast bowler who may retire from white-ball cricket after 2027",
+      "topic": "sports",
+      "source": {
+        "title": "Starc not expecting to play white-ball cricket beyond 2027 World Cup - Cricbuzz",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLWoxVXVGZVBRTVZKR1pZcnRMSzFPUTJRbEtmOTBJYzBPX1U1a0w4TXZfcTljYmhQdGdtbEc5NEtGZTVLaDJ2NW5zclFzY2tQX0RIOHJrUEFFazgxa2J4eEJCdVhKUW1HblZnSUpwR3FveTRGQkM4QkxOQmxYMVExSll1ZHpiVnB5REZ6M3llb3lHT3E3MWZJeC16TGEtODFrcjM3S3Zhb0ZZSURzRDVVNGFUYUdNUnAzR0EtXzNkdmw5Q00?oc=5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "AFCON",
+      "clue": "Name of Africa's national-team football championship featured in 2027 previews",
+      "topic": "sports",
+      "source": {
+        "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbkJERXBXYUhWbHhSUFhBUWpMMU1aNUhOa1BtcUVIRDQ1R1ZLYnJ1TUtTSlE3dGpfNGdPZlpjYzRkNHJDQlhabU5vV3ZmUjRiQTZrc0NfUEJrU0NkZ0J1OUIwYTV3WkxlVHBPbmVsZzI3VmU0dVRxeFZWS28taGc1Ti15OFRRNmhMeVVjTWNNeHd6WXdjQmxwTzJ2UWtoOU5MVG9JeFRBZWpYQdIBrwFBVV95cUxQXzNpVFlTV2sxSmo5SGhCZlJPNU4xLXczdVNQblpMb1BDX3JELXhMMGtzRUFRSzc3dURGeHYwdzN3TFZ4QkRrNHIxbDA1NU1uMlV6bDd1ZFZzbWIxOXZLc0dEZE9FUk9HNFVPa1p4SnBKNUhoMjNDWDZNSXhuTDVpZHROajFVZGlob3A5OHFVeVFkc0ZsT3doaVR2aHQ0bU1EeWdVVThhc0FWeUNEMVhv?oc=5",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "AFCON"
+        },
+        {
+          "word": "1D",
+          "guess": "NPR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "3D",
+          "guess": "WERWULF"
+        },
+        {
+          "word": "5D",
+          "guess": "NINO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "WERWULF"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "SUPER"
+        },
+        {
+          "word": "2D",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "4A",
+          "guess": "RANKINGS"
+        },
+        {
+          "word": "5D",
+          "guess": "NINO"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "AFCON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DDN"
+        },
+        {
+          "word": "2D",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "2A",
+          "guess": "SUPER"
+        },
+        {
+          "word": "3D",
+          "guess": "WERWULF"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "STARC"
+        },
+        {
+          "word": "7A",
+          "guess": "AFCON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

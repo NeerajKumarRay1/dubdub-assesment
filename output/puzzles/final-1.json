@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "###A###B#",
+    "###C#CHIP",
+    "CACTI##L#",
+    "###O#I#L#",
+    "#DARKNESS",
+    "#####D###",
+    "####FILMS",
+    "#####A###",
+    "HOLLAND##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ACTOR",
+      "clue": "Job of the 30-year-old star who passed Zoe Saldana's box-office record",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tom Holland Becomes Highest-Grossing Actor At 30 With $15.6 Billion, Beats Zoe Saldana - NDTV",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkVWU3BQOFRGYkNNd1pLM09OSnRjUHJiV1BsQUhKTi11QXB0LU1OcUtaUThNaUtPcDcweGRKaXFCSjlJeWt6ZFd4SGpXZWxKRWdpb0ljOWV5NGhTczIxMkF5ZFo4dXEzUE5NWHBRUnpkNUtTay1EYVdGdGN1NklvVUltaHNaS05vdGp0ZmpiRkJGTnlvZFpPdVNYbk9QTV9fdGs5OU1PNmI0RE9qdXdISG9QeWJ5aWUyMHk1eFBYSTJ2UlpMX2440gHPAUFVX3lxTE91ZlhqNHRRXzRQVWhQREd3UWh1SGd6VjNWN0d4WFVkdUpOeXNkRXVBTjJSVTRKZlBOUk5ZX0N0NnFyMGN1aVlEUUVCcmFzWEhYV1lTM0V2RVlMbjJ0cEw1R1MxSWFyR1FHTmk1TnJMR2tObkxQbkFtZjV1U3R6QUloOG9nU2dWWjJlNU90d0pmbmVTRlpzWGJMR2FQejB4Ukc1MGRzZ3pHcTVRa3RpTDBDbi1jcWRENmZ4clpsS1l4Y0pfZnA3V245LWY3bXdOdw?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "BILLS",
+      "clue": "What a 2027 prediction says AI must finally settle",
+      "topic": "current_affairs",
+      "source": {
+        "title": "12 Predictions For 2027, The Year AI Has To Pay Its Bills - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHp4aWNMc1pWTTY2cmNybzZaTkg4OXhPakVaZ3UyZWVSSHE0UG9HdW5oakFmdmtZTlhXT2ZMQjUwaW9zR3VTWjZ1dThubW1oTFNMeVRkeFpaVUtlUEFWck5pOWtzS1hRSncycThzbUQ1ZUNKaXM5Z1d0X2prblhNR1gtTmJlY2JIdmVMNVd3bnpsVk5Hd2laYU9GakNuS1RXSEk3NWF6aXZaNmRQcUMw?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "CHIP",
+      "clue": "Tiny semiconductor at the center of the modern tech shift",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Semiconductor and AI Revolution - pib.gov.in",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CACTI",
+      "clue": "Desert plants built for drought, now struggling with climate extremes",
+      "topic": "other",
+      "source": {
+        "title": "Cacti, the plants built for drought, can’t cope with climate extremes - Mongabay",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb05fa2pMSlZzeTdtU1NVSjlRWjhKZDF4MmctXzRZWmFpNXFYVm5kQUtoNTA1Q21IckRkMHdfaFo1SmJPeVY5bTdrVFZpTGJTX0Vab1B5UGFoWWxuT0pzdktjcjJLWW11RkxhZXU1LVl6VFdGYUxpa3prOUdibjhEWlJBMzd6eEY4ODBCd0F3VzhHQjVqY0JHNG9seFpvNGdNbTJuMy1wTUZTaHNtSDdfZnVsRy1RZElvX2JuV1hDOTPSAcYBQVVfeXFMUENtYXUwamJHU1BZdXFQXzFpVjRaQlNoREtLeHhJNS1IbGRveHppRHI0UGZHcDVDbTNtYmdOemZaa1FzYUl3OTRDYWI3RVoxVHUtQVRhY1NReTk3LVJwLVp4RzlaUDlhSzc3RTExYWdVSGlYd1dBZWZiM0xjRFFONmJ2anFuQzFzOUxGS2dnUlRBRTMzSkdvYkNqSVNhQkFnN3BxMzNzWUNGdEZSOWZ6SWdYZV85dnFhcXJtb2tDcGN5Mjk5dldn?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "INDIAN",
+      "clue": "Adjective describing the quiet films that marked 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 'quiet' Indian films that made a mark in 2026 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dkp3aFBhY1dnWUdQbHFybmhmeFVQc2JhN05xSnFEbXJFLTNjYjk4Q2hxUW9Lbno4U0dsN2xCQ1FMUm1KRFRZb2tmdkdEVjcyVkFuYVpscVNmbXM?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "DARKNESS",
+      "clue": "In the Werwulf review title, what lies beyond?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Film Review: “Werwulf” – Beyond the Darkness - The Arts Fuse",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BR3Z4QkhEdGJkaUVHZlJnTzdEQUlZM2VvdWFHLVhDd3dDVmJmeGZPellMdWdlaVRxdTBiS0NQOG0ta211LXJJS0RuTEpjVFlMMmNpVGZSOUNxNkx1OTZpZHZaNElodC05Y3AtVEItXzNadk94S3dn?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "FILMS",
+      "clue": "Quiet Indian ___ that made a mark in 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 'quiet' Indian films that made a mark in 2026 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dkp3aFBhY1dnWUdQbHFybmhmeFVQc2JhN05xSnFEbXJFLTNjYjk4Q2hxUW9Lbno4U0dsN2xCQ1FMUm1KRFRZb2tmdkdEVjcyVkFuYVpscVNmbXM?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HOLLAND",
+      "clue": "Surname of the 30-year-old star who passed Zoe Saldana at the box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tom Holland Becomes Highest-Grossing Actor At 30 With $15.6 Billion, Beats Zoe Saldana - NDTV",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkVWU3BQOFRGYkNNd1pLM09OSnRjUHJiV1BsQUhKTi11QXB0LU1OcUtaUThNaUtPcDcweGRKaXFCSjlJeWt6ZFd4SGpXZWxKRWdpb0ljOWV5NGhTczIxMkF5ZFo4dXEzUE5NWHBRUnpkNUtTay1EYVdGdGN1NklvVUltaHNaS05vdGp0ZmpiRkJGTnlvZFpPdVNYbk9QTV9fdGs5OU1PNmI0RE9qdXdISG9QeWJ5aWUyMHk1eFBYSTJ2UlpMX2440gHPAUFVX3lxTE91ZlhqNHRRXzRQVWhQREd3UWh1SGd6VjNWN0d4WFVkdUpOeXNkRXVBTjJSVTRKZlBOUk5ZX0N0NnFyMGN1aVlEUUVCcmFzWEhYV1lTM0V2RVlMbjJ0cEw1R1MxSWFyR1FHTmk1TnJMR2tObkxQbkFtZjV1U3R6QUloOG9nU2dWWjJlNU90d0pmbmVTRlpzWGJMR2FQejB4Ukc1MGRzZ3pHcTVRa3RpTDBDbi1jcWRENmZ4clpsS1l4Y0pfZnA3V245LWY3bXdOdw?oc=5",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "2D",
+          "guess": "BILLS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "CACTI"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "FILMS"
+        },
+        {
+          "word": "8A",
+          "guess": "HOLLAND"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "FILMS"
+        },
+        {
+          "word": "8A",
+          "guess": "HOLLAND"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "CACTI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BILLS"
+        },
+        {
+          "word": "3A",
+          "guess": "CHIP"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "CACTI"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "6A",
+          "guess": "DARKNESS"
+        },
+        {
+          "word": "7A",
+          "guess": "FILMS"
+        },
+        {
+          "word": "8A",
+          "guess": "HOLLAND"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
